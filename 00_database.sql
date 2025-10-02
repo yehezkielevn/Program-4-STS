@@ -1,0 +1,1 @@
+CREATE DATABASE tabel_penjualan;
